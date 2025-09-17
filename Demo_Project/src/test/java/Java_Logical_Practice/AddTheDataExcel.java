@@ -14,7 +14,7 @@ public class AddTheDataExcel {
 
 		String data[][]= {
 				{"username","password"},
-				{"bhushan","patil@123"},
+				{"bhushan Patil","patil@123"},
 				{"vinay","vinay@123"}		
 		};
 
